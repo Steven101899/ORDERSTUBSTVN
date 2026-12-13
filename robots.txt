@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://steven101899.github.io/REPO/sitemap.xml
+Sitemap: https://steven101899.github.io/ORDERSTUBSTVN/sitemap.xml
